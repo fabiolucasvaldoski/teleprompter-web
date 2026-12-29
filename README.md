@@ -1,2 +1,3 @@
-# teleprompter-web
-Teleprompter e gravação de vídeo local no navegador. Código genérico, sem dados de usuários.
+# Teleprompter Web
+
+Aplicativo estático de leitura e gravação local. Não contém roteiros, listas, credenciais ou dados pessoais. Sem bibliotecas externas, analytics, upload ou backend. Utiliza `getUserMedia`, `MediaRecorder` e Web Share/Downloads. 4K/Full HD são preferências de captura; o app exibe resolução real. O roteiro pode ser iniciado por fragmento `#p=<JSON URI-encoded>` (lido localmente e removido da barra), ou manualmente com texto. Não compartilhe o link com fragmento de um roteiro privado. Confirme a exportação em Arquivos antes de fechar a página. Nenhum arquivo é enviado automaticamente para iCloud.
