@@ -9,3 +9,7 @@ Stop interrompe leitura e indicador imediatamente, bloqueia nova gravação dura
 
 ## v1.2
 Ajuste de fonte (20–60 px), espaçamento entre letras (-1 a 4 px), altura de linha (1,15–2) e velocidade. Preferências de leitura ficam apenas no dispositivo; roteiro/número não são persistidos nesse armazenamento. Cartão com número reservado exibe `#NN` no título, número bloqueado e exporta automaticamente `#NN.mp4` ou extensão real do navegador. A pasta de destino é escolhida na exportação do Safari, não há upload automático.
+
+
+### v1.2.1
+Prévia sem recorte (`object-fit: contain`), preferência de orientação 9:16 e aviso antes de gravar caso não confirme dimensão/orientação. O navegador não pode forçar 4K nativo. Share Sheet recebe somente o arquivo, sem título/texto adicional, reduzindo a possibilidade de gerar `.txt` separado. O teste de nome `#81.mp4`, número bloqueado, fonte 45px, letras 2,25px, linhas 1,6 passou em simulação; dados pessoais não são incluídos no código público.
