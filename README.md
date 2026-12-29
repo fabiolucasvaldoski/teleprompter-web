@@ -5,3 +5,7 @@ Aplicativo estático de leitura e gravação local. Não contém roteiros, lista
 
 ## v1.1 — encerramento confiável
 Stop interrompe leitura e indicador imediatamente, bloqueia nova gravação durante finalização, aguarda os dados finais e o evento `stop`, desliga tracks e exibe arquivo salvável. Em caso de falha, tenta novamente e usa watchdog; se houver dados mas sem confirmação de finalização, sinaliza arquivo parcial. MIME normalizado antes do compartilhamento. Modo técnico cria vídeo sintético local em baixa resolução, sem câmera ou dados privados. Testes simulados: stop normal, retry, evento ausente com dados, saída vazia; nenhum falso estado de gravação. O teste de dispositivo Safari deve confirmar a qualidade real e o compartilhamento no iCloud.
+
+
+## v1.2
+Ajuste de fonte (20–60 px), espaçamento entre letras (-1 a 4 px), altura de linha (1,15–2) e velocidade. Preferências de leitura ficam apenas no dispositivo; roteiro/número não são persistidos nesse armazenamento. Cartão com número reservado exibe `#NN` no título, número bloqueado e exporta automaticamente `#NN.mp4` ou extensão real do navegador. A pasta de destino é escolhida na exportação do Safari, não há upload automático.
